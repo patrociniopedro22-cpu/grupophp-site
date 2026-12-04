@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grupo PHP | Educação e Produtos Digitais</title>
+<meta name="description" content="Grupo PHP — empresa de educação e produtos digitais. 53.620.818 PEDRO HENRIQUE PATROCINIO VILLAS BOAS — CNPJ 53.620.818/0001-73.">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg:#0e1116;--card:#161b22;--line:#262d36;--text:#e8ecf1;--muted:#9aa4b2;--accent:#3fb950;--accent2:#2ea043}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;background:rgba(14,17,22,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+  .logo{font-weight:800;font-size:20px;letter-spacing:.5px;color:var(--text)}
+  .logo span{color:var(--accent)}
+  nav a{color:var(--muted);margin-left:24px;font-size:15px}
+  nav a:hover{color:var(--text)}
+  .hero{padding:110px 0 90px;text-align:center}
+  .hero h1{font-size:clamp(32px,5vw,52px);line-height:1.15;font-weight:800;margin-bottom:20px}
+  .hero h1 span{color:var(--accent)}
+  .hero p{color:var(--muted);font-size:19px;max-width:640px;margin:0 auto 36px}
+  .btn{display:inline-block;background:var(--accent2);color:#fff;padding:14px 30px;border-radius:8px;font-weight:600}
+  .btn:hover{background:var(--accent)}
+  section{padding:80px 0;border-top:1px solid var(--line)}
+  h2{font-size:30px;margin-bottom:14px}
+  .lead{color:var(--muted);max-width:720px;margin-bottom:40px;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+  .card h3{font-size:19px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .icon{width:44px;height:44px;border-radius:10px;background:rgba(63,185,80,.12);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:16px}
+  .info{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+  .info dt{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px}
+  .info dd{font-size:17px;font-weight:500}
+  .legal h3{font-size:18px;margin:26px 0 8px}
+  .legal p,.legal li{color:var(--muted);font-size:15px}
+  .legal ul{padding-left:20px}
+  footer{border-top:1px solid var(--line);padding:36px 0;text-align:center;color:var(--muted);font-size:14px}
+  footer p{margin:4px 0}
+  @media(max-width:640px){nav{display:none}.hero{padding:80px 0 60px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="logo">Grupo <span>PHP</span></a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#atuacao">Atuação</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Construindo <span>sucesso</span><br>no mercado digital</h1>
+    <p>Criamos e distribuímos cursos, materiais e ferramentas digitais que ajudam pessoas a aprender novas habilidades e gerar renda.</p>
+    <a href="#contato" class="btn">Fale com a gente</a>
+  </div>
+</div>
+
+<section id="sobre">
+  <div class="wrap">
+    <h2>Sobre a empresa</h2>
+    <p class="lead">O Grupo PHP é o nome fantasia de 53.620.818 PEDRO HENRIQUE PATROCINIO VILLAS BOAS, inscrita no CNPJ 53.620.818/0001-73. Atuamos no Brasil e na América Latina com a edição e venda de livros e materiais digitais, sempre com foco em conteúdo prático, acessível e de qualidade.</p>
+  </div>
+</section>
+
+<section id="atuacao">
+  <div class="wrap">
+    <h2>O que fazemos</h2>
+    <p class="lead">Desenvolvemos produtos digitais completos, da criação à entrega ao cliente.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">&#9733;</div>
+        <h3>Cursos online</h3>
+        <p>Treinamentos em vídeo, passo a passo, para quem quer aprender uma nova habilidade.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#9998;</div>
+        <h3>Livros e materiais digitais</h3>
+        <p>Livros digitais, guias, apostilas, moldes e planilhas prontos para usar, entregues por acesso online.</p>
+      </div>
+      <div class="card">
+        <div class="icon">&#10148;</div>
+        <h3>Marketing digital</h3>
+        <p>Divulgação dos nossos produtos nas redes sociais e plataformas de anúncios.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <h2>Dados da empresa e contato</h2>
+    <p class="lead">Atendimento de segunda a sexta, em horário comercial.</p>
+    <dl class="info">
+      <div><dt>Razão social</dt><dd>53.620.818 PEDRO HENRIQUE PATROCINIO VILLAS BOAS</dd></div>
+      <div><dt>CNPJ</dt><dd>53.620.818/0001-73</dd></div>
+      <div><dt>Endereço</dt><dd>Rua Silvia Pozzano, 3003, Bloco 7, Apt 506 – Recreio dos Bandeirantes, Rio de Janeiro – RJ, CEP 22790-671</dd></div>
+      <div><dt>Telefone / WhatsApp</dt><dd>(21) 98933-0611</dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:contato@grupophp.com.br">contato@grupophp.com.br</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="privacidade" class="legal">
+  <div class="wrap">
+    <h2>Política de Privacidade</h2>
+    <p>Esta política explica como 53.620.818 PEDRO HENRIQUE PATROCINIO VILLAS BOAS (CNPJ 53.620.818/0001-73), nome fantasia Grupo PHP, trata os dados pessoais de quem visita este site ou compra nossos produtos, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p>
+    <h3>Dados que coletamos</h3>
+    <ul>
+      <li>Dados informados por você na compra: nome, e-mail, telefone e CPF.</li>
+      <li>Dados de navegação, como páginas visitadas e cookies, para medir o desempenho do site e dos anúncios.</li>
+    </ul>
+    <h3>Para que usamos</h3>
+    <ul>
+      <li>Entregar o produto comprado e prestar suporte.</li>
+      <li>Enviar comunicações sobre sua compra.</li>
+      <li>Melhorar nossos produtos e anúncios.</li>
+    </ul>
+    <h3>Compartilhamento</h3>
+    <p>Não vendemos seus dados. Eles são compartilhados apenas com as plataformas necessárias para processar pagamentos, entregar o produto e veicular anúncios.</p>
+    <h3>Seus direitos</h3>
+    <p>Você pode pedir acesso, correção ou exclusão dos seus dados a qualquer momento pelo e-mail contato@grupophp.com.br.</p>
+  </div>
+</section>
+
+<section id="termos" class="legal">
+  <div class="wrap">
+    <h2>Termos de Uso</h2>
+    <p>Ao acessar este site ou adquirir nossos produtos, você concorda com estes termos.</p>
+    <h3>Produtos digitais</h3>
+    <p>Nossos produtos são digitais e entregues por acesso online após a confirmação do pagamento. O conteúdo é para uso pessoal e não pode ser revendido ou distribuído sem autorização.</p>
+    <h3>Garantia e reembolso</h3>
+    <p>Respeitamos o direito de arrependimento de 7 dias previsto no Código de Defesa do Consumidor (art. 49). Para solicitar, escreva para contato@grupophp.com.br.</p>
+    <h3>Resultados</h3>
+    <p>Os resultados dependem da dedicação e aplicação de cada pessoa. Não garantimos ganhos financeiros.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Grupo PHP</strong> — 53.620.818 PEDRO HENRIQUE PATROCINIO VILLAS BOAS — CNPJ 53.620.818/0001-73</p>
+    <p>Rua Silvia Pozzano, 3003, Bloco 7, Apt 506 – Recreio dos Bandeirantes, Rio de Janeiro – RJ, CEP 22790-671</p>
+    <p><a href="#privacidade">Política de Privacidade</a> &nbsp;·&nbsp; <a href="#termos">Termos de Uso</a></p>
+    <p>&copy; 2026 Grupo PHP. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</body>
+</html>
